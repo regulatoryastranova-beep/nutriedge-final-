@@ -250,7 +250,6 @@ const newGalleryFiles = [
   'Grow Code Growth Formula Set.webp',
   'HEMORID Herbal Cream Product Display.webp',
   'HepLIV-DS Softgel Product Display.webp',
-  'IroHOPE Iron Supplement Product Showcase.webp',
   'K-FLORA Supplement Product Display.webp',
   'Kiddie Keeper Omega 3 Syrup Display.webp',
   'Lecacin Vitamin D3 Product Display.webp',
